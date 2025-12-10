@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RentCar & Maintenance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>🚗 RentCar & Maintenance</h1>
+      <nav class="navbar">
+        <div class="nav-buttons">
+          <button id="tabVehiculos" class="nav-btn active">Vehicles</button>
+          <button id="tabClientes" class="nav-btn">Customers</button>
+          <button id="tabContratos" class="nav-btn">Rentals</button>
+          <button id="tabCitas" class="nav-btn">Maintenance</button>
+        </div>
+        <div class="search-bar">
+          <input id="search" type="text" placeholder="Search..." />
+          <button id="btnBuscar">🔍 Search</button>
+        </div>
+        <button id="btnCrear" class="btn-primary">+ Create</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="content">
+    <div class="loading">Cargando...</div>
+  </main>
+
+  <!-- Modal para crear/editar -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle">Crear Nuevo</h2>
+      <form id="modalForm">
+        <div id="formFields"></div>
+        <div class="modal-buttons">
+          <button type="submit" class="btn-primary">Guardar</button>
+          <button type="button" class="btn-secondary" onclick="closeModal()">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal para detalles -->
+  <div id="detailsModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeDetailsModal()">&times;</span>
+      <h2 id="detailsTitle">Detalles</h2>
+      <div id="detailsContent"></div>
+      <button class="btn-secondary" onclick="closeDetailsModal()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
